@@ -43,8 +43,11 @@ hpghmqtt1/do/1 (Pico 0)
 hpghmqtt1/do/2 (Pico 1)
 
 hpghmqtt1/do/3 (Pico 2)
+
 :
+
 hpghmqtt1/do/12 (Pico 12)
+
 (These are on pico IO 0,1,2,3,5,6,7,8,9,10,11,12) 4 and 5 are used for I2C.
 
 Messages (payloads) are 0 for pin low and 1 for pin high or values.
