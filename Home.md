@@ -3,6 +3,7 @@ This program works with the Raspberry pi pico 2W and would probably work on the 
 If host=hpghmqtt1
 
 Publish topics:
+
 hpghmqtt1/di/1 (Pico 13)
 
 hpghmqtt1/di/2 (Pico 14)
