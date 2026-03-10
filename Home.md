@@ -11,7 +11,9 @@ hpghmqtt1/di/2 (Pico 14)
 hpghmqtt1/di/3 (Pico 15)
 
 hpghmqtt1/di/4 (Pico 16)
+
 :
+
 hpghmqtt1/di/10 (Pico 22)
 
 hpghmqtt1/ad/1 (Pico 26)
